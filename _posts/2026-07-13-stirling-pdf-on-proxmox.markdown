@@ -15,7 +15,7 @@ Using [Kwellkorn's post](https://kwellkorn.de/2026/04/08/stirling-pdf-der-neue-w
 
 ![Choose option 4 to resolve apt dependency problem while installing](assets/img/stirling-apt-dependency-error.png)
 
-* You should be able to access Stirling PDF on <container-IP>:8080. If your container is also running behind a reverse proxy, remember to set up forwarding accordingly. This will imply setting the following variable on ```/opt/Stirling-PDF/.env```: ```SYSTEM_PUBLIC_URL=http://<container-FQDN>``` as well as setting up a proxy redirect **AND** allowing WebSocket Support!
+* You should be able to access Stirling PDF on <container-IP>:8080. If your container is also running behind a reverse proxy, remember to set up forwarding accordingly. This will imply setting the following variable on ```/opt/Stirling-PDF/.env``` : ```SYSTEM_PUBLIC_URL=http://<container-FQDN>``` as well as setting up a proxy redirect **AND** allowing WebSocket Support!
 
 ```console
 client_max_body_size 500M;
